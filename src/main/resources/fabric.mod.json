@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "simpleemotes",
+	"version": "${version}",
+	"name": "Simple Emotes",
+	"description": "Emote wheel (wave, salute, dance, peer and more) synced to everyone on the server. Install on the server for others to see your emotes.",
+	"authors": ["Ron"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.ron.simpleemotes.SimpleEmotes"],
+		"client": ["dev.ron.simpleemotes.client.SimpleEmotesClient"]
+	},
+	"mixins": [
+		{ "config": "simpleemotes.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
